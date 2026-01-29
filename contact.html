@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | The Ben Shot</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <h1>Book a Session</h1>
+    <p>Alexandria, VA — Available Nationwide</p>
+  </header>
+
+  <main>
+    <!-- Contact Info Cards -->
+    <section class="contact-info">
+      <div class="info-card">
+        <label for="phone-info">Phone:</label>
+        <p id="phone-info"><a href="tel:+17634061650">763 406 1650</a></p>
+      </div>
+
+      <div class="info-card">
+        <label for="email-info">Email:</label>
+        <p id="email-info"><a href="mailto:thebenshot2024@gmail.com">thebenshot2024@gmail.com</a></p>
+      </div>
+
+      <div class="info-card">
+        <label for="location-info">Location:</label>
+        <p id="location-info">Alexandria, VA<br>Available Nationwide</p>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-box">
+      <h2>Send a Message</h2>
+      <form id="contactForm" action="https://formspree.io/f/xojdqddy" method="POST">
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 The Ben Shot. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
